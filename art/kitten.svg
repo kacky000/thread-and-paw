@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="room" cx="38%" cy="30%" r="85%">
+      <stop offset="0" stop-color="#fff3df"/>
+      <stop offset="0.45" stop-color="#f7cf9c"/>
+      <stop offset="1" stop-color="#c9784a"/>
+    </radialGradient>
+    <radialGradient id="ginger" cx="45%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#ffc27a"/>
+      <stop offset="0.6" stop-color="#f09a45"/>
+      <stop offset="1" stop-color="#c8661f"/>
+    </radialGradient>
+    <radialGradient id="cream" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#fffaf0"/>
+      <stop offset="1" stop-color="#f3dcc0"/>
+    </radialGradient>
+    <radialGradient id="iris" cx="50%" cy="45%" r="55%">
+      <stop offset="0" stop-color="#9cc9e4"/>
+      <stop offset="0.65" stop-color="#5f93b8"/>
+      <stop offset="1" stop-color="#2d4d68"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="20%" cy="12%" r="60%">
+      <stop offset="0" stop-color="#fffbe9" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#fffbe9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shade" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#6b3a1c" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#6b3a1c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="blanket" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4e6d2"/>
+      <stop offset="1" stop-color="#d9bfa0"/>
+    </linearGradient>
+    <radialGradient id="yarn" cx="35%" cy="30%" r="70%">
+      <stop offset="0" stop-color="#ff8a8a"/>
+      <stop offset="1" stop-color="#b8313d"/>
+    </radialGradient>
+    <filter id="fur" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="13" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="blur4"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="3"/>
+      <feColorMatrix values="0 0 0 0 0.45  0 0 0 0 0.28  0 0 0 0 0.15  0 0 0 0.07 0"/>
+    </filter>
+  </defs>
+
+  <!-- warm room, window light, bokeh -->
+  <rect width="1024" height="1024" fill="url(#room)"/>
+  <g filter="url(#soft)" opacity="0.7">
+    <circle cx="150" cy="170" r="70" fill="#fffbe6"/>
+    <circle cx="880" cy="140" r="55" fill="#ffe9b8"/>
+    <circle cx="820" cy="360" r="40" fill="#fff4d6"/>
+    <circle cx="110" cy="460" r="48" fill="#ffe2b0"/>
+    <circle cx="930" cy="560" r="62" fill="#ffd49a"/>
+  </g>
+
+  <!-- knitted blanket -->
+  <path d="M0 790 Q260 740 512 770 T1024 760 L1024 1024 L0 1024 Z" fill="url(#blanket)"/>
+  <g stroke="#cdb08c" stroke-width="5" fill="none" opacity="0.7">
+    <path d="M0 830 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0"/>
+    <path d="M0 890 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0"/>
+    <path d="M0 950 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0"/>
+    <path d="M0 1010 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0 q20 22 40 0"/>
+  </g>
+
+  <!-- the dangling thread and its yarn ball -->
+  <g>
+    <ellipse cx="205" cy="880" rx="95" ry="25" fill="url(#shade)"/>
+    <circle cx="200" cy="815" r="82" fill="url(#yarn)"/>
+    <g stroke="#8f2330" stroke-width="5" fill="none" opacity="0.55" stroke-linecap="round">
+      <path d="M135 770 Q200 820 265 780"/>
+      <path d="M125 815 Q200 860 278 820"/>
+      <path d="M150 870 Q210 830 270 860"/>
+      <path d="M170 740 Q150 815 190 892"/>
+      <path d="M230 740 Q265 815 225 893"/>
+    </g>
+    <path d="M270 850 C340 900 420 880 470 860" stroke="#c43a46" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- shadow under the kitten -->
+  <ellipse cx="520" cy="905" rx="250" ry="45" fill="url(#shade)"/>
+
+  <!-- the kitten -->
+  <g filter="url(#fur)">
+    <!-- tail curling round the front -->
+    <path d="M700 860 C820 860 860 760 800 700" stroke="#e98c3a" stroke-width="58" fill="none" stroke-linecap="round"/>
+    <path d="M790 690 C810 715 815 740 806 760" stroke="#c8661f" stroke-width="16" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <!-- body -->
+    <ellipse cx="512" cy="735" rx="215" ry="185" fill="url(#ginger)"/>
+    <path d="M330 700 q30 -14 60 0 M325 760 q30 -14 60 0 M640 700 q30 -14 60 0 M640 760 q30 -14 60 0" stroke="#c8661f" stroke-width="13" fill="none" stroke-linecap="round" opacity="0.6"/>
+    <ellipse cx="512" cy="720" rx="115" ry="150" fill="url(#cream)"/>
+    <!-- resting front paw -->
+    <ellipse cx="440" cy="880" rx="62" ry="40" fill="url(#cream)"/>
+    <path d="M420 905 v-18 M442 909 v-20 M464 905 v-18" stroke="#d8bb98" stroke-width="5" stroke-linecap="round"/>
+
+    <g transform="rotate(-9 512 440)">
+      <!-- ears -->
+      <path d="M318 350 L286 140 Q300 128 316 136 L450 262 Z" fill="#ee9240"/>
+      <path d="M706 350 L738 140 Q724 128 708 136 L574 262 Z" fill="#ee9240"/>
+      <path d="M336 318 L312 186 L418 272 Z" fill="#f7b3b0"/>
+      <path d="M688 318 L712 186 L606 272 Z" fill="#f7b3b0"/>
+      <path d="M330 300 l-6 -40 M346 300 l-10 -52 M694 300 l6 -40 M678 300 l10 -52" stroke="#fff6ea" stroke-width="5" stroke-linecap="round"/>
+      <!-- head with cheek fluff -->
+      <path d="M512 232 C640 232 742 300 748 420 C752 470 770 500 742 520 C760 548 724 566 700 580 C660 630 590 650 512 650 C434 650 364 630 324 580 C300 566 264 548 282 520 C254 500 272 470 276 420 C282 300 384 232 512 232 Z" fill="url(#ginger)"/>
+      <!-- forehead stripes -->
+      <path d="M512 248 v62 M478 254 q4 34 -6 58 M546 254 q-4 34 6 58" stroke="#c8661f" stroke-width="13" fill="none" stroke-linecap="round" opacity="0.75"/>
+      <path d="M292 440 q30 6 52 -8 M288 480 q32 4 56 -12 M732 440 q-30 6 -52 -8 M736 480 q-32 4 -56 -12" stroke="#c8661f" stroke-width="11" fill="none" stroke-linecap="round" opacity="0.6"/>
+      <!-- cream muzzle and chin -->
+      <ellipse cx="512" cy="560" rx="150" ry="92" fill="url(#cream)"/>
+      <ellipse cx="512" cy="470" rx="52" ry="60" fill="#fff2e0" opacity="0.8"/>
+    </g>
+  </g>
+
+  <!-- face details stay crisp -->
+  <g transform="rotate(-9 512 440)">
+    <!-- blush -->
+    <ellipse cx="380" cy="540" rx="44" ry="24" fill="#ff8f99" opacity="0.32" filter="url(#blur4)"/>
+    <ellipse cx="644" cy="540" rx="44" ry="24" fill="#ff8f99" opacity="0.32" filter="url(#blur4)"/>
+    <!-- eyes -->
+    <g>
+      <ellipse cx="418" cy="448" rx="68" ry="74" fill="#2a1a10"/>
+      <ellipse cx="418" cy="450" rx="62" ry="68" fill="url(#iris)"/>
+      <ellipse cx="418" cy="456" rx="44" ry="54" fill="#120b08"/>
+      <circle cx="442" cy="418" r="21" fill="#ffffff"/>
+      <circle cx="398" cy="482" r="9" fill="#ffffff" opacity="0.9"/>
+      <path d="M362 412 Q418 372 474 412" stroke="#ffffff" stroke-width="4" fill="none" opacity="0.25"/>
+    </g>
+    <g>
+      <ellipse cx="606" cy="448" rx="68" ry="74" fill="#2a1a10"/>
+      <ellipse cx="606" cy="450" rx="62" ry="68" fill="url(#iris)"/>
+      <ellipse cx="606" cy="456" rx="44" ry="54" fill="#120b08"/>
+      <circle cx="630" cy="418" r="21" fill="#ffffff"/>
+      <circle cx="586" cy="482" r="9" fill="#ffffff" opacity="0.9"/>
+      <path d="M550 412 Q606 372 662 412" stroke="#ffffff" stroke-width="4" fill="none" opacity="0.25"/>
+    </g>
+    <!-- nose and a tiny tongue -->
+    <path d="M490 524 Q512 512 534 524 Q526 544 512 548 Q498 544 490 524 Z" fill="#ef8f98"/>
+    <ellipse cx="504" cy="526" rx="7" ry="4" fill="#ffffff" opacity="0.6"/>
+    <path d="M512 548 v14 M512 562 q-14 16 -34 8 M512 562 q14 16 34 8" stroke="#7a3b2a" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M500 572 Q512 600 524 572 Z" fill="#f2828e"/>
+    <!-- whiskers -->
+    <g stroke="#fffaf2" stroke-width="3" stroke-linecap="round" opacity="0.85">
+      <path d="M420 560 Q330 540 250 556"/>
+      <path d="M420 574 Q330 576 256 600"/>
+      <path d="M604 560 Q694 540 774 556"/>
+      <path d="M604 574 Q694 576 768 600"/>
+    </g>
+  </g>
+
+  <!-- raised paw batting the thread, toe beans showing -->
+  <g filter="url(#fur)">
+    <path d="M640 760 C650 700 650 640 668 600" stroke="#f09a45" stroke-width="70" fill="none" stroke-linecap="round"/>
+    <ellipse cx="676" cy="560" rx="58" ry="66" fill="url(#cream)"/>
+  </g>
+  <ellipse cx="676" cy="578" rx="25" ry="20" fill="#f4a3a8"/>
+  <circle cx="644" cy="540" r="11" fill="#f4a3a8"/>
+  <circle cx="664" cy="522" r="11" fill="#f4a3a8"/>
+  <circle cx="690" cy="522" r="11" fill="#f4a3a8"/>
+  <circle cx="710" cy="540" r="11" fill="#f4a3a8"/>
+  <path d="M800 0 C800 170 770 330 700 498" stroke="#c43a46" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M700 498 q-14 8 -30 2" stroke="#c43a46" stroke-width="5" fill="none" stroke-linecap="round"/>
+
+  <!-- window light and film grain -->
+  <rect width="1024" height="1024" fill="url(#glow)"/>
+  <rect width="1024" height="1024" filter="url(#grain)"/>
+</svg>
